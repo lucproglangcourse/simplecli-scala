@@ -4,7 +4,7 @@ version := "0.1"
 
 libraryDependencies ++= Seq(
   "com.lihaoyi" %% "mainargs" % "0.6.3",
-  "org.scalatest"  %% "scalatest"  % "3.2.19"  % Test
+  "org.scalatest"  %% "scalatest"  % "3.2.20"  % Test
 )
 
 logBuffered := false
