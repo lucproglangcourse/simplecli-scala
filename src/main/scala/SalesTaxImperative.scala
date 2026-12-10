@@ -1,4 +1,4 @@
-import mainargs.{main, arg, ParserForMethods}
+import mainargs.{arg, main, ParserForMethods}
 
 object SalesTaxImperative:
 
@@ -21,7 +21,6 @@ object SalesTaxImperative:
       runningTotal += afterTaxPrice
       println(s"Processed $description @ $afterTaxPrice total = $runningTotal")
       // terminate on I/O error such as SIGPIPE
-      if scala.sys.process.stdout.checkError() then
-        sys.exit(1)
+      if scala.sys.process.stdout.checkError() then sys.exit(1)
 
 end SalesTaxImperative
