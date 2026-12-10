@@ -5,7 +5,7 @@ object SalesTaxFunctional:
   def f(lines: Iterator[String]): Iterator[Result] =
     lines
       .scanLeft("dummy", 0):
-        case ((prevItem, acc), nextItem) =>
+        case ((_, acc), nextItem) =>
           (nextItem, acc + nextItem.length)
       .drop(1)
 
